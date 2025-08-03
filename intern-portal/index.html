@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="login-page" class="page active">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Enter your name" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <div id="dashboard-page" class="page">
+            <h2>Intern Dashboard</h2>
+            <p>Welcome, <span id="intern-name"></span>!</p>
+            <div class="dashboard-section">
+                <h3>Your Referral Code</h3>
+                <p id="referral-code"></p>
+            </div>
+            <div class="dashboard-section">
+                <h3>Total Donations Raised</h3>
+                <p id="donations-raised"></p>
+            </div>
+            <div class="dashboard-section">
+                <h3>Rewards/Unlockables</h3>
+                <ul>
+                    <li>✅ Completed onboarding</li>
+                    <li>🔒 Locked: Achieve 100 donations</li>
+                    <li>🔒 Locked: Top 10 on leaderboard</li>
+                </ul>
+            </div>
+            <button id="logout-btn">Logout</button>
+        </div>
+
+        <div id="leaderboard-page" class="page">
+            <h2>Leaderboard</h2>
+            <ul id="leaderboard-list">
+                </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
